@@ -1,7 +1,7 @@
 # Hi, I'm Fedaa Mohamed
 
-**Web Developer** in Alexandria, Egypt, with 6+ years of experience, working since 2020.
-I build and host websites, manage the servers behind them, and run Meta and Google Ads campaigns.
+**Web Developer** in Alexandria, Egypt, working since 2020, combining code, server administration and advertising.
+I build websites and web apps with PHP, Laravel and WordPress, host them and run their servers, and manage the Meta and Google Ads campaigns that bring them customers. I have worked at hosting and web development companies, so I know what happens to a website after launch, not just before it.
 
 ### What I do
 - **Web development & software solutions:** websites and custom software, built, managed and maintained.
